@@ -1,0 +1,437 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		04FFC15864D17D0A47974179 /* DockCoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 621C416D257A329AB34AF80E /* DockCoreTests.swift */; };
+		0F034965B2584A1A817FD329 /* DockItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 563092F15F344C93B194A1C2 /* DockItem.swift */; };
+		17ACEAD45E748E5FA01CE391 /* LabDock.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1926805B57B5C15397727D04 /* LabDock.swift */; };
+		19E6017952591C1EE196C174 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0CD8F98541F845CC589A2021 /* SettingsView.swift */; };
+		2A25A7CC0706D5E51FB2447B /* DockGeometry.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1854E2F3CCDC757A42BF9E1 /* DockGeometry.swift */; };
+		32650481416F4F99BE0431F5 /* DockStrip.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA712EB9F60711A830FC00DF /* DockStrip.swift */; };
+		695F9DEE88D554F86979BEDA /* AppCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FEFE2A57E767ACF5907ACCE /* AppCatalog.swift */; };
+		7AA139626E2D73FF999B2A82 /* DockGeometry.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1854E2F3CCDC757A42BF9E1 /* DockGeometry.swift */; };
+		A45F63ADAEA040E3907302B3 /* DockItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 563092F15F344C93B194A1C2 /* DockItem.swift */; };
+		DA97556594E6B4806A6AE5CE /* DockStrip.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA712EB9F60711A830FC00DF /* DockStrip.swift */; };
+		E17413EDC7E7922EE3FB20A4 /* DockPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1CB5ECDF12ABEC217296709D /* DockPanel.swift */; };
+		E8FD867943B083C4FDA0AD08 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 87510FEC0C34CA8B8D6FA840 /* Assets.xcassets */; };
+		EEB38FCE7954781813CC132D /* AppCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FEFE2A57E767ACF5907ACCE /* AppCatalog.swift */; };
+		F07C0FEEBE2D8DB5E1749837 /* DockStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F430FD6CD6A98A7F1D3BBF3D /* DockStore.swift */; };
+		F4A5E4D098C5E6F2541E53D5 /* DockStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F430FD6CD6A98A7F1D3BBF3D /* DockStore.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0CD8F98541F845CC589A2021 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		1926805B57B5C15397727D04 /* LabDock.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LabDock.swift; sourceTree = "<group>"; };
+		1CB5ECDF12ABEC217296709D /* DockPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DockPanel.swift; sourceTree = "<group>"; };
+		1DB0B8999E4F85C8044B630C /* LabDock.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LabDock.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		563092F15F344C93B194A1C2 /* DockItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DockItem.swift; sourceTree = "<group>"; };
+		621C416D257A329AB34AF80E /* DockCoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DockCoreTests.swift; sourceTree = "<group>"; };
+		87510FEC0C34CA8B8D6FA840 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		8FEFE2A57E767ACF5907ACCE /* AppCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppCatalog.swift; sourceTree = "<group>"; };
+		AA712EB9F60711A830FC00DF /* DockStrip.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DockStrip.swift; sourceTree = "<group>"; };
+		E1854E2F3CCDC757A42BF9E1 /* DockGeometry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DockGeometry.swift; sourceTree = "<group>"; };
+		F430FD6CD6A98A7F1D3BBF3D /* DockStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DockStore.swift; sourceTree = "<group>"; };
+		FEFC70C603DC16D13E3A7704 /* LabDockTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LabDockTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		44C0F0C18D05A5A4FCBF5449 = {
+			isa = PBXGroup;
+			children = (
+				675BAB7B281903073F4C0284 /* LabDock */,
+				56F69C58EEBE8150A17ACEF5 /* Tests */,
+				C7770BFAE693932E97502DFF /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		56F69C58EEBE8150A17ACEF5 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				621C416D257A329AB34AF80E /* DockCoreTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		675BAB7B281903073F4C0284 /* LabDock */ = {
+			isa = PBXGroup;
+			children = (
+				8FEFE2A57E767ACF5907ACCE /* AppCatalog.swift */,
+				87510FEC0C34CA8B8D6FA840 /* Assets.xcassets */,
+				E1854E2F3CCDC757A42BF9E1 /* DockGeometry.swift */,
+				563092F15F344C93B194A1C2 /* DockItem.swift */,
+				1CB5ECDF12ABEC217296709D /* DockPanel.swift */,
+				F430FD6CD6A98A7F1D3BBF3D /* DockStore.swift */,
+				AA712EB9F60711A830FC00DF /* DockStrip.swift */,
+				1926805B57B5C15397727D04 /* LabDock.swift */,
+				0CD8F98541F845CC589A2021 /* SettingsView.swift */,
+			);
+			path = LabDock;
+			sourceTree = "<group>";
+		};
+		C7770BFAE693932E97502DFF /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1DB0B8999E4F85C8044B630C /* LabDock.app */,
+				FEFC70C603DC16D13E3A7704 /* LabDockTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1C8BCFFC069FB45B00AD98E6 /* LabDockTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4811A604071DC6BF54FA37C0 /* Build configuration list for PBXNativeTarget "LabDockTests" */;
+			buildPhases = (
+				6E06DAFBA2B35C7633367720 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LabDockTests;
+			packageProductDependencies = (
+			);
+			productName = LabDockTests;
+			productReference = FEFC70C603DC16D13E3A7704 /* LabDockTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		57D6697BC37A569C61DDBC3E /* LabDock */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4BE776692FF28FBF1E1F5BC0 /* Build configuration list for PBXNativeTarget "LabDock" */;
+			buildPhases = (
+				35E7A1F171B7EE616F6CE817 /* Sources */,
+				3FDDE2D5C9E0030E8671A53E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LabDock;
+			packageProductDependencies = (
+			);
+			productName = LabDock;
+			productReference = 1DB0B8999E4F85C8044B630C /* LabDock.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		4F456B1A044FE82B972B56B7 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					1C8BCFFC069FB45B00AD98E6 = {
+						ProvisioningStyle = Manual;
+					};
+					57D6697BC37A569C61DDBC3E = {
+						ProvisioningStyle = Manual;
+					};
+				};
+			};
+			buildConfigurationList = ACA6D2AE66DCF8F6FF479B33 /* Build configuration list for PBXProject "LabDock" */;
+			developmentRegion = de;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				de,
+			);
+			mainGroup = 44C0F0C18D05A5A4FCBF5449;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = C7770BFAE693932E97502DFF /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				57D6697BC37A569C61DDBC3E /* LabDock */,
+				1C8BCFFC069FB45B00AD98E6 /* LabDockTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3FDDE2D5C9E0030E8671A53E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E8FD867943B083C4FDA0AD08 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		35E7A1F171B7EE616F6CE817 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				695F9DEE88D554F86979BEDA /* AppCatalog.swift in Sources */,
+				2A25A7CC0706D5E51FB2447B /* DockGeometry.swift in Sources */,
+				0F034965B2584A1A817FD329 /* DockItem.swift in Sources */,
+				E17413EDC7E7922EE3FB20A4 /* DockPanel.swift in Sources */,
+				F07C0FEEBE2D8DB5E1749837 /* DockStore.swift in Sources */,
+				DA97556594E6B4806A6AE5CE /* DockStrip.swift in Sources */,
+				17ACEAD45E748E5FA01CE391 /* LabDock.swift in Sources */,
+				19E6017952591C1EE196C174 /* SettingsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6E06DAFBA2B35C7633367720 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EEB38FCE7954781813CC132D /* AppCatalog.swift in Sources */,
+				04FFC15864D17D0A47974179 /* DockCoreTests.swift in Sources */,
+				7AA139626E2D73FF999B2A82 /* DockGeometry.swift in Sources */,
+				A45F63ADAEA040E3907302B3 /* DockItem.swift in Sources */,
+				F4A5E4D098C5E6F2541E53D5 /* DockStore.swift in Sources */,
+				32650481416F4F99BE0431F5 /* DockStrip.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		0B3BBB33C2BF5FEE1324C276 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 4;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = LabDock/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.1.2;
+				PRODUCT_BUNDLE_IDENTIFIER = de.lrdtiberius.labdock;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		2026EE5CEC4EC83D402D1E37 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = de.lrdtiberius.labdock.tests;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		3A586190F0D5DF41A8395151 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = de.lrdtiberius.labdock.tests;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		43EC4C29E926A5E1B68811BB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = "arm64 x86_64";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 4;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = LabDock/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.1.2;
+				ONLY_ACTIVE_ARCH = NO;
+				PRODUCT_BUNDLE_IDENTIFIER = de.lrdtiberius.labdock;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		D61DFC5C391468BC13B6B4C6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		DFDD75FBBF74F836C97874FD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4811A604071DC6BF54FA37C0 /* Build configuration list for PBXNativeTarget "LabDockTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3A586190F0D5DF41A8395151 /* Debug */,
+				2026EE5CEC4EC83D402D1E37 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		4BE776692FF28FBF1E1F5BC0 /* Build configuration list for PBXNativeTarget "LabDock" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0B3BBB33C2BF5FEE1324C276 /* Debug */,
+				43EC4C29E926A5E1B68811BB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		ACA6D2AE66DCF8F6FF479B33 /* Build configuration list for PBXProject "LabDock" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D61DFC5C391468BC13B6B4C6 /* Debug */,
+				DFDD75FBBF74F836C97874FD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 4F456B1A044FE82B972B56B7 /* Project object */;
+}
